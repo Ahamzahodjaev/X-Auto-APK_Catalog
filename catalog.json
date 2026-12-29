@@ -1,1 +1,54 @@
-{"apps": []}
+{
+  "apps": [
+    {
+      "name": "Яндекс Навигатор",
+      "packageName": "ru.yandex.yandexnavi",
+      "version": "25.3.3",
+      "versionCode": 738435000,
+      "size": 194097209,
+      "sha256": "e8396ce89e01249e20c80937897d6b0193d15647b64633d697721fee822441e1",
+      "tag": "apps-v1",
+      "asset": "Navigator.apk"
+    },
+    {
+      "name": "Radio FM",
+      "packageName": "com.radio.fmradio",
+      "version": "18.1.0",
+      "versionCode": 682,
+      "size": 46153195,
+      "sha256": "2eee5f55d6c3a9d730711c7d3f0902b4847c0c313258a667deebc0e241078fde",
+      "tag": "apps-v1",
+      "asset": "RadioFM.apk"
+    },
+    {
+      "name": "YouTube Morphe",
+      "packageName": "app.morphe.android.youtube",
+      "version": "21.23.492",
+      "versionCode": 1561177001,
+      "size": 208639352,
+      "sha256": "ddd927ddc24394fc47af32e13a67bd1b06a3bd15bc2ee612a9c0192fb48749de",
+      "tag": "apps-v1",
+      "asset": "YoutubeMorphe.apk"
+    },
+    {
+      "name": "microG",
+      "packageName": "app.revanced.android.gms",
+      "version": "0.3.13.2.250932",
+      "versionCode": 250932004,
+      "size": 105561934,
+      "sha256": "62119f040d629a9cd3225f280649a464936730c6466cafb5b9dd5ded14269a65",
+      "tag": "apps-v1",
+      "asset": "MicroG.apk"
+    },
+    {
+      "name": "Android System WebView",
+      "packageName": "com.android.webview",
+      "version": "153.0.8010.37",
+      "versionCode": 801003701,
+      "size": 305367753,
+      "sha256": "ff1dcc07234bd00bcc8bb71e4fc2662a43962531458a63fb5a95576724263c6c",
+      "tag": "apps-v1",
+      "asset": "Webview.apk"
+    }
+  ]
+}
